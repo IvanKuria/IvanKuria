@@ -13,9 +13,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [IvanKuria/census-dashboard](https://github.com/IvanKuria/census-dashboard) - USDA NASS Census of Agriculture interactive explorer (2002-2022) (4 days ago)
-- [IvanKuria/cost-return-tool-sf](https://github.com/IvanKuria/cost-return-tool-sf) - cost and return tool for diverse farming operations (6 days ago)
-- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (6 days ago)
+- [IvanKuria/census-dashboard](https://github.com/IvanKuria/census-dashboard) - USDA NASS Census of Agriculture interactive explorer (2002-2022) (5 days ago)
+- [IvanKuria/cost-return-tool-sf](https://github.com/IvanKuria/cost-return-tool-sf) - cost and return tool for diverse farming operations (1 week ago)
+- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (1 week ago)
 - [IvanKuria/emerald-evolved-web](https://github.com/IvanKuria/emerald-evolved-web) - The Emerald Evolved website: play the patch in your browser (bring your own ROM), a breeding sandbox and the Species Registry. (2 weeks ago)
 - [IvanKuria/minecraft-first-world](https://github.com/IvanKuria/minecraft-first-world) - Code from my attempt to recover the world in Notch's first Minecraft video (May 2009). Unsolved - tools and partial results. (2 weeks ago)
 - [IvanKuria/pokeemerald-real-genetics](https://github.com/IvanKuria/pokeemerald-real-genetics) - Pokémon Emerald, but breeding follows real genetics. Playable version of the video 'I Gave Pokémon Real Genetics'. Built on pret/pokeemerald. (1 month ago)
