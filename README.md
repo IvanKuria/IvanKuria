@@ -13,14 +13,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [IvanKuria/census-dashboard](https://github.com/IvanKuria/census-dashboard) - USDA NASS Census of Agriculture interactive explorer (2002-2022) (5 days ago)
+- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (1 day ago)
+- [IvanKuria/census-dashboard](https://github.com/IvanKuria/census-dashboard) - USDA NASS Census of Agriculture interactive explorer (2002-2022) (6 days ago)
 - [IvanKuria/cost-return-tool-sf](https://github.com/IvanKuria/cost-return-tool-sf) - cost and return tool for diverse farming operations (1 week ago)
-- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (1 week ago)
 - [IvanKuria/emerald-evolved-web](https://github.com/IvanKuria/emerald-evolved-web) - The Emerald Evolved website: play the patch in your browser (bring your own ROM), a breeding sandbox and the Species Registry. (2 weeks ago)
 - [IvanKuria/minecraft-first-world](https://github.com/IvanKuria/minecraft-first-world) - Code from my attempt to recover the world in Notch's first Minecraft video (May 2009). Unsolved - tools and partial results. (2 weeks ago)
 - [IvanKuria/pokeemerald-real-genetics](https://github.com/IvanKuria/pokeemerald-real-genetics) - Pokémon Emerald, but breeding follows real genetics. Playable version of the video 'I Gave Pokémon Real Genetics'. Built on pret/pokeemerald. (1 month ago)
 - [IvanKuria/minecraft-periodic-table](https://github.com/IvanKuria/minecraft-periodic-table) - Minecraft's own periodic table, built from the game's recipe files the same way Mendeleev built the real one. (1 month ago)
-- [IvanKuria/rate-my-slugs](https://github.com/IvanKuria/rate-my-slugs) -  (3 months ago)
+- [IvanKuria/rate-my-slugs](https://github.com/IvanKuria/rate-my-slugs) -  (4 months ago)
 - [IvanKuria/sms-code-bridge](https://github.com/IvanKuria/sms-code-bridge) -  (4 months ago)
 - [IvanKuria/marlowe](https://github.com/IvanKuria/marlowe) - A cat sits on your pages and writes a novel out of your typing. Counts keystrokes only, never what you type. (4 months ago)
 
@@ -34,9 +34,9 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [colinvkim/Radix](https://github.com/colinvkim/Radix) ([v1.9.0](https://github.com/colinvkim/Radix/releases/tag/v1.9.0), 1 week ago) - Modern, extremely fast macOS disk space analyzer.
+- [colinvkim/Radix](https://github.com/colinvkim/Radix) ([v1.9.0](https://github.com/colinvkim/Radix/releases/tag/v1.9.0), 2 weeks ago) - Modern, extremely fast macOS disk space analyzer.
 - [IvanKuria/pokeemerald-real-genetics](https://github.com/IvanKuria/pokeemerald-real-genetics) ([v1.0.0](https://github.com/IvanKuria/pokeemerald-real-genetics/releases/tag/v1.0.0), 1 month ago) - Pokémon Emerald, but breeding follows real genetics. Playable version of the video 'I Gave Pokémon Real Genetics'. Built on pret/pokeemerald.
-- [IvanKuria/rate-my-slugs](https://github.com/IvanKuria/rate-my-slugs) ([v2.2.0](https://github.com/IvanKuria/rate-my-slugs/releases/tag/v2.2.0), 3 months ago)
+- [IvanKuria/rate-my-slugs](https://github.com/IvanKuria/rate-my-slugs) ([v2.2.0](https://github.com/IvanKuria/rate-my-slugs/releases/tag/v2.2.0), 4 months ago)
 - [IvanKuria/sms-code-bridge](https://github.com/IvanKuria/sms-code-bridge) ([v0.3.0](https://github.com/IvanKuria/sms-code-bridge/releases/tag/v0.3.0), 4 months ago)
 - [IvanKuria/ivans-menu](https://github.com/IvanKuria/ivans-menu) ([v1.0.0](https://github.com/IvanKuria/ivans-menu/releases/tag/v1.0.0), 4 months ago) - An unofficial, Wii-menu-inspired interactive desktop launcher for macOS. Not affiliated with Nintendo.
 
