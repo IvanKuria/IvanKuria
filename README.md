@@ -13,9 +13,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (6 days ago)
+- [IvanKuria/cost-study-repricer](https://github.com/IvanKuria/cost-study-repricer) - Agricultural cost study repricer (1 week ago)
 - [IvanKuria/census-dashboard](https://github.com/IvanKuria/census-dashboard) - USDA NASS Census of Agriculture interactive explorer (2002-2022) (1 week ago)
-- [IvanKuria/cost-return-tool-sf](https://github.com/IvanKuria/cost-return-tool-sf) - cost and return tool for diverse farming operations (1 week ago)
+- [IvanKuria/cost-return-tool-sf](https://github.com/IvanKuria/cost-return-tool-sf) - cost and return tool for diverse farming operations (2 weeks ago)
 - [IvanKuria/emerald-evolved-web](https://github.com/IvanKuria/emerald-evolved-web) - The Emerald Evolved website: play the patch in your browser (bring your own ROM), a breeding sandbox and the Species Registry. (3 weeks ago)
 - [IvanKuria/minecraft-first-world](https://github.com/IvanKuria/minecraft-first-world) - Code from my attempt to recover the world in Notch's first Minecraft video (May 2009). Unsolved - tools and partial results. (3 weeks ago)
 - [IvanKuria/pokeemerald-real-genetics](https://github.com/IvanKuria/pokeemerald-real-genetics) - Pokémon Emerald, but breeding follows real genetics. Playable version of the video 'I Gave Pokémon Real Genetics'. Built on pret/pokeemerald. (1 month ago)
@@ -42,10 +42,10 @@
 
 #### ⭐ Recent Stars
 
-- [jrz97619761/test-model-thing](https://github.com/jrz97619761/test-model-thing) - A small work-in-progress language model framework for experimenting and training with various architectures, built with MLX. (2 months ago)
+- [jrz97619761/test-model-thing](https://github.com/jrz97619761/test-model-thing) - A small work-in-progress language model framework for experimenting and training with various architectures, built with MLX. (3 months ago)
 - [danielpetho/fancy](https://github.com/danielpetho/fancy) -  (3 months ago)
 - [ZimengXiong/tinyTouch](https://github.com/ZimengXiong/tinyTouch) - authenticate, sudo, login with your fingerprint wire(less)ly without having to spend $149 at the cost of some security (4 months ago)
-- [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser (4 months ago)
+- [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser (5 months ago)
 - [tldraw/tldraw-office](https://github.com/tldraw/tldraw-office) - A desktop app for using tldraw with local files. (5 months ago)
 
 ![](https://github-readme-stats.vercel.app/api?username=IvanKuria&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true)
