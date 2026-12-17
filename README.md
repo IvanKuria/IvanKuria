@@ -34,7 +34,7 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [colinvkim/Radix](https://github.com/colinvkim/Radix) ([v1.9.0](https://github.com/colinvkim/Radix/releases/tag/v1.9.0), 2 weeks ago) - Modern, extremely fast macOS disk space analyzer.
+- [colinvkim/Radix](https://github.com/colinvkim/Radix) ([v1.9.0](https://github.com/colinvkim/Radix/releases/tag/v1.9.0), 3 weeks ago) - Modern, extremely fast macOS disk space analyzer.
 - [IvanKuria/pokeemerald-real-genetics](https://github.com/IvanKuria/pokeemerald-real-genetics) ([v1.0.0](https://github.com/IvanKuria/pokeemerald-real-genetics/releases/tag/v1.0.0), 1 month ago) - Pokémon Emerald, but breeding follows real genetics. Playable version of the video 'I Gave Pokémon Real Genetics'. Built on pret/pokeemerald.
 - [IvanKuria/rate-my-slugs](https://github.com/IvanKuria/rate-my-slugs) ([v2.2.0](https://github.com/IvanKuria/rate-my-slugs/releases/tag/v2.2.0), 4 months ago)
 - [IvanKuria/sms-code-bridge](https://github.com/IvanKuria/sms-code-bridge) ([v0.3.0](https://github.com/IvanKuria/sms-code-bridge/releases/tag/v0.3.0), 4 months ago)
